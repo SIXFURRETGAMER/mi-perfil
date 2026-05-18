@@ -1,0 +1,248 @@
+/* --- Estilos Generales y Paleta de Colores --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #191818; /* neutral-dark */
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.portfolio-container {
+    background-color: #F5D1B0; /* accent2 (Fondo lila/rosa del lienzo) */
+    /* Nota: Ajusté el color al lila visual de tu lienzo, si prefieres el de la paleta usa #F5D1B0 */
+    background: #c394f0; /* Color lila real de tu captura */
+    width: 100%;
+    max-width: 1200px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* --- Encabezado --- */
+.main-header {
+    display: flex;
+    justify-content: center; /* Centra el conjunto (texto + imagen) en la pantalla */
+    align-items: center;     /* Alinea verticalmente el texto y la imagen al centro */
+    gap: 15px;               /* Espacio de separación entre el nombre y la imagen */
+    margin-bottom: 25px;
+}
+
+.main-header h1 {
+    color: #6a1b9a; /* El color morado de tu diseño */
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0; /* Eliminamos el margen inferior para que no se desalinee con la foto */
+}
+
+.header-avatar {
+    width: 50px;       /* Ajusta este valor si quieres la imagen más grande o más chica */
+    height: 50px;      /* Mismo valor que el ancho para mantener la proporción cuadrada */
+    border-radius: 50%; /* Hace la imagen completamente redonda (estilo avatar) */
+    object-fit: cover; /* Evita que la imagen se distorsione al recortarla */
+    border: 2px solid #6a1b9a; /* Opcional: un pequeño borde del color del texto para combinar */
+}
+
+/* --- Layout Principal --- */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 850px) {
+    .grid-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.row-flex {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 550px) {
+    .row-flex {
+        flex-direction: column;
+    }
+}
+
+/* --- Tarjetas (Cards) --- */
+.card {
+    border-radius: 4px;
+    padding: 15px;
+    color: #ffffff;
+}
+
+.card h2 {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+/* Formación Académica */
+.educacion {
+    background-color: #7b4c6e; /* Tono vino/morado opaco */
+    border: 2px solid #000;
+    flex: 1;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    font-size: 0.85rem;
+}
+
+.logo-escuela {
+    width: 80px;
+    height: auto;
+    margin-top: 10px;
+}
+
+/* Redes */
+.redes {
+    background-color: #277427; /* Verde de la captura */
+    border: 2px solid #000;
+    flex: 1;
+}
+
+.card-content-redes {
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+/* Hobbies */
+.hobbies {
+    background-color: #fffbc8; 
+    color: #000;
+    border: 4px dashed #e65103; 
+    padding: 20px; /* Un poco más de aire por dentro de la tarjeta */
+}
+
+.hobbies-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Más separación entre la lista de texto y las fotos */
+}
+
+.hobbies-images {
+    display: flex;
+    justify-content: space-between; /* Distribuye las imágenes de extremo a extremo */
+    gap: 15px; /* Más espacio horizontal entre las fotos */
+}
+
+.hobbies-images img {
+    width: 31%; /* Ajustado para aprovechar mejor el ancho */
+    height: 140px; /* ¡Aquí subimos la altura para que se vean más largas! */
+    object-fit: cover; /* Mantiene la imagen sin deformar, recortando los bordes excedentes */
+    border: 2px solid #000; /* Borde un poco más marcado como el de tu diseño */
+    border-radius: 4px; /* Un ligero toque curvo en las esquinas de las fotos */
+}
+
+/* Criptografía */
+.criptografia {
+    background-color: #d500f9; /* Magenta/Fucsia brillante */
+    border: 2px solid #000;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cripto-section {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    font-size: 0.85rem;
+    border-bottom: 1px dashed rgba(255,255,255,0.4);
+    padding-bottom: 15px;
+}
+
+.cripto-section:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.cripto-text {
+    flex: 1;
+    line-height: 1.4;
+}
+
+.cripto-text p {
+    margin-bottom: 8px;
+}
+
+.cripto-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border: 2px solid #fff;
+    background-color: #fff;
+}
+
+/* --- Descargables (Footer) --- */
+.descargables {
+    background-color: #7b4c6e;
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px solid #000;
+    text-align: center;
+}
+
+.descargables h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+.download-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.download-links a {
+    color: #fff;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.download-links a:hover {
+    text-decoration: underline;
+}
+
+
+/*-----------------------------------*/
+.card-content-redes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Espaciado vertical entre cada red social */
+    font-size: 0.95rem;
+    padding-left: 10px; /* Ligero margen izquierdo general */
+}
+
+.red-item {
+    display: flex;
+    align-items: center; /* Alinea verticalmente al centro la imagen y el texto */
+    gap: 12px; /* Espacio horizontal entre la imagen y el texto */
+}
+
+.red-icon {
+    width: 24px; /* Ajusta el ancho de los iconos */
+    height: auto; /* Mantiene la proporción de la imagen */
+    object-fit: contain;
+}
