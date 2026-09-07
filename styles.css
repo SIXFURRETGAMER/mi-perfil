@@ -246,3 +246,38 @@ body {
     height: auto; /* Mantiene la proporción de la imagen */
     object-fit: contain;
 }
+
+/*------------------------------*/
+
+/* --- Ajuste de la descripción --- */
+
+.center {
+    grid-column: 1 / -1; /* La descripción ocupa todo el ancho */
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.Descripcion {
+    width: 100%;
+    background-color: #F79FA0;
+    border: 2px solid #000000;
+    padding: 15px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.Descripcion p {
+    margin: 0;
+    line-height: 1.4;
+    font-size: 0.85rem;
+}
+
+/* --- Mantener las dos columnas debajo de la descripción --- */
+
+.left-column {
+    grid-column: 1;
+}
+
+.right-column {
+    grid-column: 2;
+}
